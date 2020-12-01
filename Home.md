@@ -1,3 +1,6 @@
+<p align="center">
+<img src="https://images.gitee.com/uploads/images/2020/1201/153538_5324cb8a_2071767.png" width="394" height="131" alt="Icon"/>
+
 这里可以让你了解包含的模块的细节
 
 用于 web 项目的原生 js 开发的工具库 && 控件库。
